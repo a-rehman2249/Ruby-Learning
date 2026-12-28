@@ -1,3 +1,5 @@
+#grade calculator
+
 def gradecalculator(marks)
   if marks>100 || marks <0
     return "Invalid marks entered"

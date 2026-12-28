@@ -1,4 +1,4 @@
-
+#generting invioce from hashmap
 def generate_invoice(data)
   data.each do |key, val|
     puts "#{key} : #{val}"

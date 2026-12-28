@@ -1,3 +1,5 @@
+#checking palandrome
+
 def isplaindrome1(arr)
   i=0
   j=arr.length-1
